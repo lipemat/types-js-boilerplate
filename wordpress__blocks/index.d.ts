@@ -577,6 +577,7 @@ declare module '@wordpress/blocks' {
 			lineHeight: boolean;
 			textAlign?: boolean | Array<'left' | 'right' | 'center'>;
 			textIndent?: boolean;
+			textShadow?: boolean;
 		};
 		/**
 		 * Can this block be hidden?
