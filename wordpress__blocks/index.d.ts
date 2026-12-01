@@ -474,6 +474,7 @@ declare module '@wordpress/blocks' {
 		ariaLabel?: boolean;
 		// Support background styles.
 		background?: {
+			backgroundClip?: boolean;
 			backgroundImage?: boolean;
 			backgroundSize?: boolean;
 			gradient?: boolean;

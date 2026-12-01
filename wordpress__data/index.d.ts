@@ -694,19 +694,29 @@ not yet been saved.
 		 * @link https://developer.wordpress.org/block-editor/reference-guides/data/data-core-blocks/#getdefaultblockvariation
 		 */
 		getDefaultBlockVariation: <Attr = Object, V extends string = string>( name: string, scope?: WPBlockVariationScope ) => BlockVariation<Attr, V> | undefined;
+		/**
+		 * Get a block support value as a dot-separated path or an array of path segments.
+		 *
+		 * @link https://developer.wordpress.org/block-editor/reference-guides/data/data-core-blocks/#getblocksupport
+		 */
+		getBlockSupport: ( nameOrType: string | RegisteredBlock, feature: string | string[], defaultSupports?: unknown ) => unknown;
+		/**
+		 * Does a block support a feature as a dot-separated path or an array of path segments.
+		 *
+		 * @link https://developer.wordpress.org/block-editor/reference-guides/data/data-core-blocks/#hasblocksupport
+		 */
+		hasBlockSupport: ( nameOrType: string | RegisteredBlock, feature: string | string[], defaultSupports?: boolean ) => boolean;
 
 		// @todo properly type the rest of these as needed.
 		// @todo As these are typed, add the definitions to @wordpress/blocks see getBlockType as an example.
 		getActiveBlockVariation: () => any;
 		getBlockStyles: () => any;
-		getBlockSupport: () => any;
 		getChildBlockNames: () => any;
 		getCollections: () => any;
 		getDefaultBlockName: () => any;
 		getFreeformFallbackBlockName: () => any;
 		getGroupingBlockName: () => any;
 		getUnregisteredFallbackBlockName: () => any;
-		hasBlockSupport: () => any;
 		hasChildBlocks: () => any;
 		hasChildBlocksWithInserterSupport: () => any;
 		isMatchingSearchTerm: () => any;

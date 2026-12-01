@@ -1173,6 +1173,7 @@ declare module '@wordpress/components' {
 		separatorType?: 'none' | 'fullWidth' | 'topFullWidth';
 		shiftStep?: number;
 		showTooltip?: boolean;
+		size?: 'default' | 'compact';
 		step?: number | 'any';
 		trackColor?: string;
 		type?: 'slider' | 'stepper';
