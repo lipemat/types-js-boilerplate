@@ -252,13 +252,19 @@ declare module '@wordpress/block-editor' {
 			'bindings' |
 			'border' |
 			'color' |
+			'content' |
 			'default' |
 			'dimensions' |
+			'effects' |
+			'elements' |
 			'filter' |
+			'layout' |
 			'list' |
 			'position' |
 			'settings' |
+			'style-state' |
 			'styles' |
+			'transform' |
 			'typography';
 	};
 

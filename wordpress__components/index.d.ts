@@ -110,6 +110,17 @@ declare module '@wordpress/components' {
 		disableCustomGradients?: boolean;
 		gradients?: GradientOption[];
 		onChange: ( value: string ) => void;
+		/**
+		 * How the swatches are presented to assistive technology.
+		 *
+		 * - `listbox` uses one tab stop and arrow-key navigation.
+		 * - `toggle-buttons` gives each swatch a tab stop and exposes selection with `aria-pressed`.
+		 * - `command-buttons` gives each swatch a tab stop and exposes no selection state.
+		 *
+		 * @since WP 7.2
+		 * @default 'listbox'
+		 */
+		presentation?: 'listbox' | 'toggle-buttons' | 'command-buttons';
 		value?: string | null;
 	}
 
@@ -653,6 +664,17 @@ declare module '@wordpress/components' {
 		disableCustomColors?: boolean;
 		label?: ReactNode;
 		onChange: ( currentValue: string ) => void;
+		/**
+		 * How the swatches are presented to assistive technology.
+		 *
+		 * - `listbox` uses one tab stop and arrow-key navigation.
+		 * - `toggle-buttons` gives each swatch a tab stop and exposes selection with `aria-pressed`.
+		 * - `command-buttons` gives each swatch a tab stop and exposes no selection state.
+		 *
+		 * @since WP 7.2
+		 * @default 'listbox'
+		 */
+		presentation?: 'listbox' | 'toggle-buttons' | 'command-buttons';
 		value?: string;
 	}
 
